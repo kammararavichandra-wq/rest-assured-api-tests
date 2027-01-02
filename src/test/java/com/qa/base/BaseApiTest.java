@@ -13,7 +13,7 @@ public class BaseApiTest {
         return given()
                 .baseUri("https://restful-booker.herokuapp.com")
                 .contentType(ContentType.JSON)
-                .accept(ContentType.JSON);
+                .accept("application/json");
     }
 
     // Test data: the JSON body for one booking
